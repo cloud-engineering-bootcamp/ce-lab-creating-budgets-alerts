@@ -12,9 +12,3 @@
 - Tag-based budgets require cost allocation tags to be activated in Billing
 - Automated actions add enforcement beyond simple email notifications
 - Budget configurations should be version-controlled with Terraform
- 
-## Screenshots
-- sns-subscription-confirmed.png
-- budget-list-console.png
-- budget-alerts-thresholds.png
-- budget-action-configuration.png
